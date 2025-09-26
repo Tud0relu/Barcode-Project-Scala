@@ -1,0 +1,631 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3bbdae7e-2003-4098-a67c-99e52b5a7234" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/.idea/codeStyles/Project.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/.idea/codeStyles/codeStyleConfig.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/.idea/material_theme_project_new.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test01_user_updates.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test02_upgrade_plan.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test03_commisions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test04_commisions_advanced.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test05_savings_update.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test06_cashback.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test07_simple_split_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test08_advanced_split_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test09_business_account_simple.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test10_business_account_limits.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test11_errors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test12_split_and_spend.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test13_more_savings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test14_more_business.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test15_commerciants.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test16_split_and_withdraw_with_commisions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test17_business_and_commerciant.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test18_large_input_part1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test19_large_input_part2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/input/test20_large_input_part3.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test01_user_updates.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test02_upgrade_plan.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test03_commisions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test04_commisions_advanced.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test05_savings_update.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test06_cashback.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test07_simple_split_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test08_advanced_split_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test09_business_account_simple.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test10_business_account_limits.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test11_errors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test12_split_and_spend.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test13_more_savings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test14_more_business.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test15_commerciants.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test16_split_and_withdraw_with_commisions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test17_business_and_commerciant.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test18_large_input_part1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test19_large_input_part2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/ref/ref_test20_large_input_part3.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/checker/Checker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/checker/CheckerConstants.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/checker/Checkstyle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/checker/DoubleDeserializer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/Account.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/AddAccount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/Card.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/CheckCardStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/CreateCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/CurrencyExchange.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/DeleteCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/EmailForAccount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/FundsResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/MinimumBalanceResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/OneTimeCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/PayOnline.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/PrintTransactions.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/PrintUsersResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/Report.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/SendMoney.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/SpendingsReport.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/SplitPayment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/Transaction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/User.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/classes/UserToJson.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/fileio/CommandInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/fileio/CommerciantInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/fileio/ExchangeInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/fileio/ObjectInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/fileio/UserInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/main/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/main/Test.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/java/org/poo/utils/Utils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/resources/checkstyle-10.20.1-all.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/resources/checkstyle.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Etapa2/src/main/resources/poo_checks.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/.idea/codeStyles/Project.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/.idea/codeStyles/codeStyleConfig.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/.idea/material_theme_project_new.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test01_user_updates.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test02_upgrade_plan.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test03_commisions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test04_commisions_advanced.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test05_savings_update.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test06_cashback.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test07_simple_split_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test08_advanced_split_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test09_business_account_simple.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test10_business_account_limits.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test11_errors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test12_split_and_spend.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test13_more_savings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test14_more_business.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test15_commerciants.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test16_split_and_withdraw_with_commisions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test17_business_and_commerciant.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test18_large_input_part1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test19_large_input_part2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/input/test20_large_input_part3.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test01_user_updates.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test02_upgrade_plan.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test03_commisions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test04_commisions_advanced.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test05_savings_update.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test06_cashback.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test07_simple_split_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test08_advanced_split_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test09_business_account_simple.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test10_business_account_limits.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test11_errors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test12_split_and_spend.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test13_more_savings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test14_more_business.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test15_commerciants.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test16_split_and_withdraw_with_commisions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test17_business_and_commerciant.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test18_large_input_part1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test19_large_input_part2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/ref/ref_test20_large_input_part3.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/checker/Checker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/checker/CheckerConstants.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/checker/Checkstyle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/checker/DoubleDeserializer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/Account.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/AddAccount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/Card.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/CheckCardStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/CreateCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/CurrencyExchange.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/DeleteCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/EmailForAccount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/FundsResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/MinimumBalanceResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/OneTimeCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/PayOnline.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/PrintTransactions.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/PrintUsersResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/Report.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/SendMoney.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/ServicePlan.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/SpendingsReport.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/SplitPayment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/Transaction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/UpgradePlan.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/User.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/classes/UserToJson.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/fileio/CommandInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/fileio/CommerciantInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/fileio/ExchangeInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/fileio/ObjectInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/fileio/UserInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/main/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/main/Test.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/java/org/poo/utils/Utils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/resources/checkstyle-10.20.1-all.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/resources/checkstyle.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-Partea2/src/main/resources/poo_checks.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/.idea/codeStyles/Project.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/.idea/codeStyles/codeStyleConfig.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/.idea/material_theme_project_new.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test01_create.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test02_delete.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test03_one_time_card.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test04_funds.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test05_money_flow.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test06_non_existing.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test07_send_money_part1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test08_send_money_part2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test09_print_transactions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test10_errors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test11_card_status.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test12_continuous_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test13_savings_account.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test14_split_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test15_every_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test16_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test17_spendings_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test18_large_input_1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test19_large_input_2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/input/test20_large_input_3.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test01_create.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test02_delete.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test03_one_time_card.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test04_funds.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test05_money_flow.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test06_non_existing.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test07_send_money_part1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test08_send_money_part2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test09_print_transactions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test10_errors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test11_card_status.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test12_continuous_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test13_savings_account.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test14_split_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test15_every_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test16_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test17_spendings_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test18_large_input_1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test19_large_input_2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/ref/ref_test20_large_input_3.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/checker/Checker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/checker/CheckerConstants.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/checker/Checkstyle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/checker/DoubleDeserializer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/classes/Account.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/classes/Card.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/classes/CurrencyExchange.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/classes/Transaction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/classes/Users.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/fileio/CommandInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/fileio/CommerciantInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/fileio/ExchangeInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/fileio/ObjectInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/fileio/UserInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/main/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/main/Test.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/java/org/poo/utils/Utils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/resources/checkstyle-10.20.1-all.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/resources/checkstyle.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect-PrimaParte/src/main/resources/poo_checks.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/.idea/codeStyles/Project.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/.idea/codeStyles/codeStyleConfig.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/.idea/material_theme_project_new.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test01_create.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test02_delete.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test03_one_time_card.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test04_funds.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test05_money_flow.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test06_non_existing.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test07_send_money_part1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test08_send_money_part2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test09_print_transactions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test10_errors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test11_card_status.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test12_continuous_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test13_savings_account.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test14_split_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test15_every_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test16_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test17_spendings_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test18_large_input_1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test19_large_input_2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/input/test20_large_input_3.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test01_create.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test02_delete.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test03_one_time_card.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test04_funds.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test05_money_flow.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test06_non_existing.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test07_send_money_part1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test08_send_money_part2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test09_print_transactions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test10_errors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test11_card_status.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test12_continuous_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test13_savings_account.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test14_split_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test15_every_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test16_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test17_spendings_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test18_large_input_1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test19_large_input_2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/ref/ref_test20_large_input_3.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/java/org/poo/checker/Checker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/java/org/poo/checker/CheckerConstants.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/java/org/poo/checker/Checkstyle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/java/org/poo/checker/DoubleDeserializer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/java/org/poo/fileio/CommandInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/java/org/poo/fileio/CommerciantInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/java/org/poo/fileio/ExchangeInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/java/org/poo/fileio/ObjectInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/java/org/poo/fileio/UserInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/java/org/poo/main/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/java/org/poo/main/Test.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/java/org/poo/utils/Utils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/resources/checkstyle-10.20.1-all.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/resources/checkstyle.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiect1/src/main/resources/poo_checks.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/.idea/codeStyles/Project.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/.idea/codeStyles/codeStyleConfig.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/.idea/material_theme_project_new.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/Petcu_Tudor-Mihai323CD.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/git_log.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/checker/Checker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/checker/CheckerConstants.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/checker/Checkstyle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/checker/DoubleDeserializer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/Account.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/AddAccount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/AddFundsResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/Card.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/CheckCardStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/CreateCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/CurrencyExchange.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/DeleteCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/EmailForAccount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/MinimumBalanceResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/OneTimeCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/PayOnline.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/PrintTransactions.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/PrintUsersResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/Report.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/SendMoney.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/SpendingsReport.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/SplitPayment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/Transaction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/User.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/classes/UserToJson.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/fileio/CommandInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/fileio/CommerciantInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/fileio/ExchangeInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/fileio/ObjectInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/fileio/UserInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/main/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/main/Test.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/TemaEtapa1POO_Petcu_Tudor-Mihai323CD/src/main/java/org/poo/utils/Utils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/git_log.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test01_create.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test02_delete.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test03_one_time_card.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test04_funds.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test05_money_flow.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test06_non_existing.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test07_send_money_part1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test08_send_money_part2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test09_print_transactions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test10_errors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test11_card_status.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test12_continuous_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test13_savings_account.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test14_split_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test15_every_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test16_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test17_spendings_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test18_large_input_1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test19_large_input_2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/input/test20_large_input_3.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test01_create.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test02_delete.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test03_one_time_card.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test04_funds.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test05_money_flow.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test06_non_existing.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test07_send_money_part1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test08_send_money_part2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test09_print_transactions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test10_errors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test11_card_status.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test12_continuous_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test13_savings_account.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test14_split_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test15_every_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test16_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test17_spendings_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test18_large_input_1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test19_large_input_2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/ref/ref_test20_large_input_3.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/checker/Checker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/checker/CheckerConstants.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/checker/Checkstyle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/checker/DoubleDeserializer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/Account.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/AddAccount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/Card.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/CheckCardStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/CreateCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/CurrencyExchange.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/DeleteCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/EmailForAccount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/FundsResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/MinimumBalanceResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/OneTimeCard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/PayOnline.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/PrintTransactions.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/PrintUsersResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/Report.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/SendMoney.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/SpendingsReport.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/SplitPayment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/Transaction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/User.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/classes/UserToJson.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/fileio/CommandInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/fileio/CommerciantInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/fileio/ExchangeInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/fileio/ObjectInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/fileio/UserInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/main/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/main/Test.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/java/org/poo/utils/Utils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/resources/checkstyle-10.20.1-all.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/resources/checkstyle.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../J-POO-Morgan-Proiectul1/src/main/resources/poo_checks.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test01_create.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test02_delete.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test03_one_time_card.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test04_funds.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test05_money_flow.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test06_non_existing.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test07_send_money_part1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test08_send_money_part2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test09_print_transactions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test10_errors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test11_card_status.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test12_continuous_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test13_savings_account.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test14_split_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test15_every_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test16_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test17_spendings_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test18_large_input_1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test19_large_input_2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../input/test20_large_input_3.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../log.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test01_create.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test02_delete.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test03_one_time_card.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test04_funds.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test05_money_flow.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test06_non_existing.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test07_send_money_part1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test08_send_money_part2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test09_print_transactions.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test10_errors.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test11_card_status.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test12_continuous_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test13_savings_account.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test14_split_payments.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test15_every_payment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test16_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test17_spendings_report.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test18_large_input_1.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test19_large_input_2.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ref/ref_test20_large_input_3.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/poo/checker/Checker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/poo/checker/CheckerConstants.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/poo/checker/Checkstyle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/poo/checker/DoubleDeserializer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/poo/fileio/CommandInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/poo/fileio/CommerciantInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/poo/fileio/ExchangeInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/poo/fileio/ObjectInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/poo/fileio/UserInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/poo/main/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/poo/main/Test.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/poo/utils/Utils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/resources/checkstyle-10.20.1-all.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/resources/checkstyle.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/resources/poo_checks.xml" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2us3vnet6iIS4P2A1ZiHEUlWVfj" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "ScalaTest.Test.executor": "Run",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="ScalaProjectSettings">
+    <option name="migrateConfigurationsNotificationShown" value="true" />
+    <option name="scala3DisclaimerShown" value="true" />
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.26199.169" />
+        <option value="bundled-js-predefined-d6986cc7102b-9c94529fcfe0-JavaScript-IU-252.26199.169" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3bbdae7e-2003-4098-a67c-99e52b5a7234" name="Changes" comment="" />
+      <created>1743023690362</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1743023690362</updated>
+      <workItem from="1743023691532" duration="4409000" />
+      <workItem from="1743066150244" duration="1718000" />
+      <workItem from="1743069936073" duration="3751000" />
+      <workItem from="1743077208605" duration="4945000" />
+      <workItem from="1743093200427" duration="17953000" />
+      <workItem from="1743160639287" duration="941000" />
+      <workItem from="1743179040245" duration="8504000" />
+      <workItem from="1743202815835" duration="4634000" />
+      <workItem from="1743256769727" duration="9693000" />
+      <workItem from="1743340519759" duration="20465000" />
+      <workItem from="1743426172221" duration="2247000" />
+      <workItem from="1743498480447" duration="1144000" />
+      <workItem from="1743517542439" duration="334000" />
+      <workItem from="1743518926310" duration="297000" />
+      <workItem from="1743526669480" duration="5017000" />
+      <workItem from="1743578982581" duration="1783000" />
+      <workItem from="1743581812270" duration="1069000" />
+      <workItem from="1743617451255" duration="3176000" />
+      <workItem from="1743626432073" duration="3591000" />
+      <workItem from="1743671156358" duration="862000" />
+      <workItem from="1743681250181" duration="2723000" />
+      <workItem from="1743766137417" duration="2798000" />
+      <workItem from="1743786961008" duration="6146000" />
+      <workItem from="1743846737639" duration="5438000" />
+      <workItem from="1743923853992" duration="2000" />
+      <workItem from="1743966792928" duration="2043000" />
+      <workItem from="1744019408416" duration="2990000" />
+      <workItem from="1744024501872" duration="65000" />
+      <workItem from="1744025716143" duration="533000" />
+      <workItem from="1744033486595" duration="628000" />
+      <workItem from="1744050449106" duration="5794000" />
+      <workItem from="1744131462226" duration="7208000" />
+      <workItem from="1744179818932" duration="3654000" />
+      <workItem from="1744214611339" duration="10641000" />
+      <workItem from="1744262414045" duration="6530000" />
+      <workItem from="1744275953312" duration="4933000" />
+      <workItem from="1744286817372" duration="4000" />
+      <workItem from="1744572860545" duration="6000" />
+      <workItem from="1744621471541" duration="618000" />
+      <workItem from="1744628722555" duration="9000" />
+      <workItem from="1748106583244" duration="3182000" />
+      <workItem from="1748167593394" duration="8760000" />
+      <workItem from="1748295352350" duration="1433000" />
+      <workItem from="1748333319572" duration="15000" />
+      <workItem from="1748367294504" duration="2557000" />
+      <workItem from="1748406727035" duration="15000" />
+      <workItem from="1758869225774" duration="423000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/Decoder.scala</url>
+          <line>2</line>
+          <properties>
+            <option name="lambda-ordinal" value="0" />
+          </properties>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.util.NoSuchElementException" package="java.util" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
